@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Bites Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">UrbanBites</div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav id="navLinks">
+    <a href="#">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Delicious Food Experience</h1>
+    <p>Premium taste. Fresh ingredients.</p>
+    <button onclick="scrollToContact()">Reserve Now</button>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="menu">
+  <h2>Popular Dishes</h2>
+
+  <div class="menu-container">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800">
+      <h3>Chicken Biryani</h3>
+      <p>₹250</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e">
+      <h3>Farmhouse Pizza</h3>
+      <p>₹350</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" width="250">
+      <h3>Classic Burger</h3>
+      <p>₹180</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+  <h2>Why Choose Us</h2>
+  <div class="features">
+    <div>🍽️ Quality Food</div>
+    <div>⚡ Fast Service</div>
+    <div>💯 Hygiene</div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Book a Table</h2>
+
+  <form onsubmit="sendWhatsApp(event)">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="date" id="date" required>
+    <button type="submit">Book via WhatsApp</button>
+  </form>
+</section>
+
+<!-- WhatsApp Floating Button -->
+<a href="#" class="whatsapp" onclick="sendQuickWhatsApp()">💬</a>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Urban Bites</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
